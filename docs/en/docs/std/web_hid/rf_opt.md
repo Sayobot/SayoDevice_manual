@@ -1,4 +1,4 @@
-# Wireless Guide
+33333333335353656366363663636363666366566666668888888988888888888888888888888813475656565653131225474# Wireless Guide
 
 > ## Wired/Wireless Switching  
 Automatic when cable connected/disconnected  
@@ -7,7 +7,7 @@ Automatic when cable connected/disconnected
 > ## 2.4G/BT Mode Switch
 1. Connect via USB  
 2. Modify in **RF Settings** → Save & unplug  
-
+33233
 ---
 > ## Multi-Bluetooth Switching
 1. Set switching key in **Key Bindings**
